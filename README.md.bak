@@ -1,0 +1,14 @@
+# MERN Backend CI/CD Example
+
+This project demonstrates a minimal Express backend with a CI/CD pipeline using GitHub Actions and Docker Hub.
+
+## Endpoints
+- `GET /api/health` — Health check endpoint
+
+## Scripts
+- `npm start` — Start the server
+- `npm test` — Run tests
+
+## Docker
+- Build: `docker build -t yourusername/mern-backend-cicd .`
+- Run: `docker run -p 3000:3000 yourusername/mern-backend-cicd`
