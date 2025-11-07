@@ -24,3 +24,6 @@ This project is containerized using Docker and can be run easily with Docker Com
 - The container runs as a non-root user for security.
 - The default command starts the app with `node src/index.js`.
 - If you need to change the exposed port, update both the `EXPOSE` line in the `Dockerfile` and the `ports` mapping in `docker-compose.yml`.
+
+got this issue for git.. have raised a ticket with git for thesame
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/3ff0de63-3ead-4435-83f5-419391abba03" />
